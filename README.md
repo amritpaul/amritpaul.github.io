@@ -1,1 +1,0 @@
-https://amritpaul.github.io/
